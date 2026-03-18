@@ -18,6 +18,7 @@ A university grade management system built with Python and PostgreSQL for SJSU D
 main.py                 # CLI entry point and menu handlers
 models.py               # Data models (Person, Student, Professor, Course, Grade, LoginUser)
 university_system.py    # Core business logic (CRUD, search, sort, stats)
+report_generator.py     # Report generation (by course, student, professor)
 auth_service.py         # Authentication and user registration
 db_manager.py           # PostgreSQL connection and query execution
 config.py               # Database configuration
@@ -40,8 +41,8 @@ tests/
 1. Clone the repository:
 
 ```bash
-git clone <repo-url>
-cd lab_1_checkmygrade
+git clone https://github.com/ishuapurva1996/CheckMyGradeApp.git
+cd CheckMyGradeApp
 ```
 
 2. Create and activate a virtual environment:
