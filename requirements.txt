@@ -1,0 +1,4 @@
+bcrypt==5.0.0
+fpdf2==2.8.7
+psycopg2-binary==2.9.11
+pytest==9.0.2
